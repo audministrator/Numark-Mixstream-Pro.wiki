@@ -1,6 +1,6 @@
 Welcome to the Numark Mixstream Pro wiki!  \  
 
-<img width="1156" height="616" alt="image" src="https://github.com/user-attachments/assets/0d1aa2a0-eaef-46e9-b7e4-73a49bf2e9b5" />
+<img Width= 80% height= auto alt="image" src="https://github.com/user-attachments/assets/0d1aa2a0-eaef-46e9-b7e4-73a49bf2e9b5" />
 
 
 **Mapping Documentation :**
