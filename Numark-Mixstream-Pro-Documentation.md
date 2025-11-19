@@ -26,7 +26,7 @@ Shifted hitcue 5 - 8 using Pad 1 - 4
 
 <img width="1004" height="536" alt="image" src="https://github.com/user-attachments/assets/46f9601c-bdad-4751-b118-aef1a710e8e6" />
 
-MIXXX butoons LED 22 / 23 / 24 / 25 sync \
+MIXXX buttons LED 22 / 23 / 24 / 25 sync \
 Headphone PFL L/R LED 18 \ 
 Effect Unit 1 - 2 / Effect 1 - 3 : LED 13 (1-3)
 
@@ -39,18 +39,18 @@ DIMMED LEDS at OFF status 18 / 22 / 23 / 24 / 25
 <img width="1004" height="536" alt="image" src="https://github.com/user-attachments/assets/28fbcf0d-f90a-48ab-87d6-7e5bbb72d9ed" />
 
 28 4 Pad LEDs light up depending on the hotcue count saved per track  \
-Shift button turns the 4 PADs in to 8  \
+9  Shift button turns the 4 PADs in to 8  \
 29 Cue button : If Hotcues > 4 the cue button indicator will blink  \
-2 FX Racks / 3 Units are now available for 2 channels, When active button LEDs are blinking  \
+2  FX Racks / 3 Units are now available for 2 channels, When active button LEDs are blinking  \
 FX become active when FX ON / HOLD toggles are used in combination with the 3 FX buttons \
 FX botton 4 is still unassigned ...
 
 <img width="1004" height="536" alt="image" src="https://github.com/user-attachments/assets/4d54c823-e67b-42ab-a8af-f414866623c3" />
 
-Added Autoloop 31 / 28 \
-* PAD 1 = 4 beats \
-* PAD 2 = 8 beats \
-* PAD 3 = 16 beats \
+Added Autoloop 31 / 28 
+* PAD 1 = 4 beats 
+* PAD 2 = 8 beats 
+* PAD 3 = 16 beats 
 * PAD 4 = 32 beats 
 
 Added AUX1 input - Spotify Helper :  \
@@ -60,14 +60,13 @@ When Deck 1 or Deck 2 ejected and not loaded AUX PLAY will be activated \
 
 <img width="1004" height="536" alt="image" src="https://github.com/user-attachments/assets/8886e11a-a7be-4309-b900-c15cf3de121f" />
 
-Added BeatloopRoll 32 \
+Added BeatloopRoll 32 
 
-* PAD 1 = 0.5 beats \
-* PAD 2 = 1 beats \
-* PAD 3 = 4 beats \
-* PAD 4 = 8 beats \
+* PAD 1 = 0.5 beats 
+* PAD 2 = 1 beats 
+* PAD 3 = 4 beats 
+* PAD 4 = 8 beats 
 
 Added AUX 1 button 8 \
-
 This will activate the AUX 1 for [SPOTIFY in the MIXXX](https://audministrator.wordpress.com/2023/02/21/mixxx-spotify-in-the-mixxx/)
 
