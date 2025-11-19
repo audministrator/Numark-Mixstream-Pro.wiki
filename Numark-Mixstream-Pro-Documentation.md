@@ -45,3 +45,16 @@ Shift button turns the 4 PADs in to 8  \
 FX become active when FX ON / HOLD toggles are used in combination with the 3 FX buttons \
 FX botton 4 is still unassigned ...
 
+<img width="1004" height="536" alt="image" src="https://github.com/user-attachments/assets/4d54c823-e67b-42ab-a8af-f414866623c3" />
+
+Added Autoloop 31 / 28 \
+* PAD 1 = 4 beats \
+* PAD 2 = 8 beats \
+* PAD 3 = 16 beats \
+* PAD 4 = 32 beats 
+
+Added AUX1 input - Spotify Helper :  \
+https://audministrator.wordpress.com/2023/02/21/mixxx-spotify-in-the-mixxx/  \
+When Deck 1 or Deck 2 loaded the AUX crossfader orientation will be oposite  \
+When Deck 1 or Deck 2 ejected and not loaded AUX PLAY will be activated \
+
