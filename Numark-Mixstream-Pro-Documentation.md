@@ -58,3 +58,16 @@ https://audministrator.wordpress.com/2023/02/21/mixxx-spotify-in-the-mixxx/  \
 When Deck 1 or Deck 2 loaded the AUX crossfader orientation will be oposite  \
 When Deck 1 or Deck 2 ejected and not loaded AUX PLAY will be activated \
 
+<img width="1004" height="536" alt="image" src="https://github.com/user-attachments/assets/8886e11a-a7be-4309-b900-c15cf3de121f" />
+
+Added BeatloopRoll 32 \
+
+* PAD 1 = 0.5 beats \
+* PAD 2 = 1 beats \
+* PAD 3 = 4 beats \
+* PAD 4 = 8 beats \
+
+Added AUX 1 button 8 \
+
+This will activate the AUX 1 for [SPOTIFY in the MIXXX](https://audministrator.wordpress.com/2023/02/21/mixxx-spotify-in-the-mixxx/)
+
