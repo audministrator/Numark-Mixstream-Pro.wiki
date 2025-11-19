@@ -1,4 +1,4 @@
-Welcome to the Numark Mixstream Pro wiki!  \  
+**Welcome to the Numark Mixstream Pro wiki! **
 
 <img Width= 80% height= auto alt="image" src="https://github.com/user-attachments/assets/0d1aa2a0-eaef-46e9-b7e4-73a49bf2e9b5" />
 
