@@ -35,3 +35,13 @@ Effect Unit 1 - 2 / Effect 1 - 3 : LED 13 (1-3)
 VU Meter LED 17 Volume L/R \ 
 Saved Loop Button ON / OFF LED 30 \
 DIMMED LEDS at OFF status 18 / 22 / 23 / 24 / 25 
+
+<img width="1004" height="536" alt="image" src="https://github.com/user-attachments/assets/28fbcf0d-f90a-48ab-87d6-7e5bbb72d9ed" />
+
+28 4 Pad LEDs light up depending on the hotcue count saved per track  \
+Shift button turns the 4 PADs in to 8  \
+29 Cue button : If Hotcues > 4 the cue button indicator will blink  \
+2 FX Racks / 3 Units are now available for 2 channels, When active button LEDs are blinking  \
+FX become active when FX ON / HOLD toggles are used in combination with the 3 FX buttons \
+FX botton 4 is still unassigned ...
+
