@@ -24,8 +24,8 @@ LED lights are initialized at startup \
 LED 22 / 23 / 24 / 25 / 28 / 29 
 
 SHIFT Button function : 8 Hotcues using 4 Pads  \
-Unshifted Hotcue 1 - 4 using Pad 1 - 4  \
-Shifted Hotcue 5 - 8 using Pad 1 - 4  
+> Unshifted Hotcue 1 - 4 using Pad 1 - 4  \
+>Shifted Hotcue 5 - 8 using Pad 1 - 4  
 
 <img Width= 90% height= Auto alt="image" src="https://github.com/user-attachments/assets/46f9601c-bdad-4751-b118-aef1a710e8e6" />
 
