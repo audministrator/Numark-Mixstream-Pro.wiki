@@ -73,3 +73,5 @@ Added BeatloopRoll 32
 Added AUX 1 button 8 \
 This will activate the AUX 1 for [SPOTIFY in the MIXXX](https://audministrator.wordpress.com/2023/02/21/mixxx-spotify-in-the-mixxx/)
 
+Added Vinyl Break Effect
+Shift + Play will activat the Vinyl Break Effect
