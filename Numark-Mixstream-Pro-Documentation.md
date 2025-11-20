@@ -30,7 +30,7 @@ Shifted Hotcue 5 - 8 using Pad 1 - 4
 <img Width= 90% height= Auto alt="image" src="https://github.com/user-attachments/assets/46f9601c-bdad-4751-b118-aef1a710e8e6" />
 
 MIXXX buttons LED 22 / 23 / 24 / 25 sync \
-Headphone PFL L/R LED 18 \ 
+Headphone PFL L/R LED 18 
 Effect Unit 1 - 2 / Effect 1 - 3 : LED 13 (1-3)
 
 <img Width= 90% height= Auto alt="image" src="https://github.com/user-attachments/assets/258d77b5-0608-4d02-9212-2c6236a66b59" />
@@ -51,10 +51,10 @@ FX botton 4 is still unassigned ...
 <img Width= 90% height= Auto alt="image" src="https://github.com/user-attachments/assets/4d54c823-e67b-42ab-a8af-f414866623c3" />
 
 Added Autoloop 31 / 28 
-* PAD 1 = 4 beats 
-* PAD 2 = 8 beats 
-* PAD 3 = 16 beats 
-* PAD 4 = 32 beats 
+* PAD 1 = 0.5 beats / Shifted 0.25 beats
+* PAD 2 = 2 beats 
+* PAD 3 = 4 beats 
+* PAD 4 = 8 beats 
 
 Added AUX1 input - Spotify Helper :  \
 https://audministrator.wordpress.com/2023/02/21/mixxx-spotify-in-the-mixxx/  \
@@ -65,10 +65,10 @@ When Deck 1 or Deck 2 ejected and not loaded AUX PLAY will be activated \
 
 Added BeatloopRoll 32 
 
-* PAD 1 = 0.5 beats 
-* PAD 2 = 1 beats 
-* PAD 3 = 4 beats 
-* PAD 4 = 8 beats 
+* PAD 1 = 0.25 beats
+* PAD 2 = 0.5 beats 
+* PAD 3 = 1 beats 
+* PAD 4 = 2 beats 
 
 Added AUX 1 button 8 \
 This will activate the AUX 1 for [SPOTIFY in the MIXXX](https://audministrator.wordpress.com/2023/02/21/mixxx-spotify-in-the-mixxx/)
